@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>IT Support Ticket</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>IT Support Ticket Lookup</h1>
+
+  <label for="ticketNum">Ticket Number:</label>
+  <input type="text" id="ticketNum" placeholder="Enter ticket number">
+  <button id="btnGetTicket">Get Ticket</button>
+
+  <div id="message"></div>
+
+  <h2>Ticket Information</h2>
+  <p>Request Date: <span id="reqDate"></span></p>
+  <p>Employee ID: <span id="empID"></span></p>
+  <p>First Name: <span id="fName"></span></p>
+  <p>Last Name: <span id="lName"></span></p>
+  <p>Problem Description: <span id="probDesc"></span></p>
+  <p>Status: <span id="status"></span></p>
+  <p>Response: <span id="response"></span></p>
+
+  <script src="main.js"></script>
+</body>
+</html>
